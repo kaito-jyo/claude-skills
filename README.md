@@ -9,6 +9,7 @@ Claude Code 用のスキル集です。
 | Skill | What it does | Requirements |
 |---|---|---|
 | [excel-evidence](skills/excel-evidence/) | Walks through a web flow, takes a full-length screenshot of each screen, and pastes them into an Excel workbook as test evidence. | Windows, desktop Excel, Playwright MCP |
+| [web-login](skills/web-login/) | Logs in to a web system as a test user (per environment: DEV / IT / ST) without the AI seeing the username or password. Pairs with excel-evidence. | Playwright MCP with `--secrets` |
 
 Open a skill's folder for its details.
 

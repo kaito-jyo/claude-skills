@@ -40,7 +40,12 @@ Plan the flow first with `browser_snapshot`. Then run the whole navigation and e
 
 ### Login
 
-If the system needs a login, ask the user for the credentials when you need them. Never write credentials into the skill, a reference file, a script file or the workbook. Ask whether the login screen should be part of the evidence; if it should, capture it after typing the user ID and before submitting. Password fields are masked, but confirm nothing sensitive shows.
+If the system needs a login, use the `web-login` skill. It logs in as a named user in a named environment (DEV / IT / ST) without you seeing the credentials. Never ask for credentials, and never write them into the skill, a reference file, a script file or the workbook.
+
+- Do the login first with web-login. Then run the flow script from the logged-in page; the script must not navigate back to the login URL.
+- Ask whether the login screen should be part of the evidence. If it should, web-login captures it after typing and before submitting: save it as `01_login.png` in this run's screenshot folder and number the later screens from `02`. The username is visible in it.
+- With no file name given, put the environment in the default name: `evidence_<flow name>_<ENV>.xlsx`.
+- If the system has no web-login reference file yet, set one up with the user first (see web-login).
 
 ### Full-length capture: pick by how the page scrolls
 
