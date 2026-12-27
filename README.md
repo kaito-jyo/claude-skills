@@ -25,7 +25,7 @@ You only need to copy the skills you use.
 
 GitHub Copilot also supports Agent Skills in the same `SKILL.md` format, so these skills work without changes in VS Code agent mode and Copilot CLI.
 
-- Personal skills (all projects): copy them to `%USERPROFILE%\.copilot\skills\`. Copilot also reads `%USERPROFILE%\.claude\skills\`.
+- Personal skills (all projects): copy them to `%USERPROFILE%\.copilot\skills\`. Copilot CLI does not read `%USERPROFILE%\.claude\skills\`, so copy them even if Claude Code already has them.
 - Project skills: copy them to `.github\skills\` in the project.
 - To check that a skill was picked up, run **Chat: Open Customizations** from the VS Code Command Palette.
 
