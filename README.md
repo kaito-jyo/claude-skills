@@ -10,6 +10,7 @@ Claude Code 用のスキル集です。
 |---|---|---|
 | [excel-evidence](skills/excel-evidence/) | Walks through a web flow, takes a full-length screenshot of each screen, and pastes them into an Excel workbook as test evidence. | Windows, desktop Excel, Playwright MCP |
 | [web-login](skills/web-login/) | Logs in to a web system as a test user (per environment: DEV / IT / ST) without the AI seeing the username or password. Pairs with excel-evidence. | Playwright MCP with `--secrets` |
+| [secure-curl](skills/secure-curl/) | Runs curl requests with HTTP Basic authentication without the AI seeing the credentials. Sends them only to allowed hosts and masks them in the output. | Windows, curl.exe, PowerShell 5.1+ |
 
 Open a skill's folder for its details.
 
